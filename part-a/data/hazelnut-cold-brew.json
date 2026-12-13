@@ -1,0 +1,39 @@
+{
+  "slug": "hazelnut-cold-brew",
+  "name": "Daily Brew Hazelnut Cold Brew",
+  "label": "Hazelnut",
+  "tagline": "The same 14-hour cold brew, lightly sweetened with natural hazelnut flavour.",
+  "description": "Daily Brew Hazelnut Cold Brew, 200 ml x 6 pack. Ready to drink, lightly sweetened, about 150 mg caffeine per bottle.",
+  "pack": { "count": 6, "size": "200 ml" },
+  "price": 580,
+  "mrp": 650,
+  "theme": { "bg": "#E9EBDF", "ink": "#1A130D", "accent": "#7A4A1C", "liquid": "#5B381F" },
+  "benefits": [
+    { "title": "Dessert flavour, coffee body", "text": "Natural hazelnut flavour sits on top of the same smooth cold brew, so it tastes round and nutty, not syrupy." },
+    { "title": "Lightly sweetened", "text": "Enough sweetness to drink it straight from the bottle, far less than a café flavoured latte." },
+    { "title": "Ready when you are", "text": "Shake, pour over ice and drink. About 150 mg of caffeine per 200 ml bottle." }
+  ],
+  "serve": [
+    "Keep the bottles in the fridge at 2-6 °C until you are ready.",
+    "Shake well, then pour over a glass of ice.",
+    "Try 1 part cold brew with 1 part cold milk for a hazelnut latte."
+  ],
+  "ingredients": "Filtered water, 100% Arabica coffee, sugar, natural hazelnut flavour.",
+  "allergens": "Flavoured with natural hazelnut flavour. If you have a nut allergy, read the allergen label on the pack and ask your doctor before drinking.",
+  "faqs": [
+    { "q": "Does it contain real nuts?", "a": "It uses natural hazelnut flavour. If you have a nut allergy, read the allergen label on the pack and check with your doctor first." },
+    { "q": "How sweet is it?", "a": "Lightly sweetened. It is sweeter than Classic and much less sweet than a café flavoured latte." },
+    { "q": "How long does it last?", "a": "Unopened bottles stay good until the best-before date if kept at 2-6 °C. Once opened, finish within 7 days." },
+    { "q": "Is the caffeine the same as Classic?", "a": "Yes, about 150 mg per 200 ml bottle." }
+  ],
+  "reviews": {
+    "average": 4.5,
+    "count": 612,
+    "items": [
+      { "name": "Neha P.", "city": "Pune", "stars": 5, "text": "The hazelnut is gentle, not artificial. I drink it over ice with no milk at all." },
+      { "name": "Karan M.", "city": "Hyderabad", "stars": 4, "text": "A bit sweeter than I expected, but very easy to drink on a hot afternoon." },
+      { "name": "Farah A.", "city": "Ahmedabad", "stars": 5, "text": "Mixed with milk it tastes like a café hazelnut latte at a third of the price." }
+    ]
+  },
+  "related": ["classic-cold-brew"]
+}

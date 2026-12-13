@@ -1,0 +1,39 @@
+{
+  "slug": "classic-cold-brew",
+  "name": "Daily Brew Classic Cold Brew",
+  "label": "Classic",
+  "tagline": "Steeped cold for 14 hours. Smooth, low in acidity, no sugar added.",
+  "description": "Daily Brew Classic Cold Brew, 200 ml x 6 pack. Ready to drink, unsweetened, about 150 mg caffeine per bottle.",
+  "pack": { "count": 6, "size": "200 ml" },
+  "price": 540,
+  "mrp": 600,
+  "theme": { "bg": "#E6EDEC", "ink": "#16110E", "accent": "#1B5A55", "liquid": "#2E1C12" },
+  "benefits": [
+    { "title": "Smooth, not bitter", "text": "Cold steeping pulls out the sweet, chocolatey notes and leaves most of the sharp acidity behind." },
+    { "title": "Ready when you are", "text": "Shake, pour over ice and drink. No grinding, no waiting, no equipment." },
+    { "title": "A steady lift", "text": "About 150 mg of caffeine in each 200 ml bottle, a little under two cups of instant coffee." }
+  ],
+  "serve": [
+    "Keep the bottles in the fridge at 2-6 °C until you are ready.",
+    "Shake well, then pour over a glass of ice.",
+    "Drink it as it is, or mix 1 part cold brew with 1 part cold milk for a creamier cup."
+  ],
+  "ingredients": "Filtered water, 100% Arabica coffee.",
+  "allergens": "No added sugar, milk or nuts. Once opened, keep refrigerated and finish within 7 days.",
+  "faqs": [
+    { "q": "How long does it last?", "a": "Unopened bottles stay good until the best-before date on the bottle if kept at 2-6 °C. Once opened, finish within 7 days." },
+    { "q": "Is it sweetened?", "a": "No. Classic has no added sugar. Add sugar or milk yourself if you like." },
+    { "q": "How much caffeine is in a bottle?", "a": "About 150 mg per 200 ml bottle. If you are pregnant, on medication or have a heart condition, please ask your doctor before drinking it." },
+    { "q": "How long does delivery take?", "a": "Orders ship in 1-2 business days and arrive in 3-7 business days, depending on your pin code. Shipping is free above ₹499." }
+  ],
+  "reviews": {
+    "average": 4.6,
+    "count": 1284,
+    "items": [
+      { "name": "Asha R.", "city": "Bengaluru", "stars": 5, "text": "Replaced my daily café run. Tastes smooth even without sugar, and the bottles fit in the fridge door." },
+      { "name": "Rohit K.", "city": "Mumbai", "stars": 5, "text": "Arrived cold-packed and well sealed. I add a splash of milk and it tastes like a proper latte." },
+      { "name": "Meera S.", "city": "Delhi", "stars": 4, "text": "Great flavour. I would like a larger pack, but the 6 bottles last me a week." }
+    ]
+  },
+  "related": ["hazelnut-cold-brew"]
+}

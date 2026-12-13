@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Daily Brew</title>
+<meta name="description" content="">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="offer" class="offer" role="status" hidden></div>
+<header class="top"><a class="brand" href="./">Daily Brew</a></header>
+
+<main id="app"><p class="muted pad">Loading product…</p></main>
+
+<div id="buybar" class="buybar" inert>
+  <div><strong id="bar-price"></strong><span id="bar-name" class="muted"></span></div>
+  <button class="cta" type="button">Add to cart</button>
+</div>
+
+<!-- The page template. Every product-specific word, number and colour is filled in from data/<slug>.json by app.js. -->
+<template id="tpl">
+  <article class="pdp">
+    <section class="hero">
+      <div class="stage">
+        <svg viewBox="0 0 120 260" role="img" aria-label="Bottle of cold brew">
+          <defs>
+            <path id="glass" d="M46 24H74V52C74 62 100 66 100 90V236Q100 252 84 252H36Q20 252 20 236V90C20 66 46 62 46 52Z"/>
+            <clipPath id="clip"><use href="#glass"/></clipPath>
+          </defs>
+          <rect x="44" y="6" width="32" height="18" rx="3" fill="var(--ink)"/>
+          <g clip-path="url(#clip)">
+            <rect x="0" y="0" width="120" height="260" fill="#fff" opacity=".35"/>
+            <rect class="liquid" x="0" y="84" width="120" height="176" fill="var(--liquid)"/>
+          </g>
+          <use href="#glass" fill="none" stroke="var(--ink)" stroke-width="1.5"/>
+          <rect x="30" y="140" width="60" height="72" rx="4" fill="var(--bg)"/>
+          <text x="60" y="160" text-anchor="middle" font-size="8" fill="var(--ink)" font-family="Bricolage Grotesque, system-ui, sans-serif">Daily Brew</text>
+          <text id="label" x="60" y="184" text-anchor="middle" font-size="15" font-weight="700" fill="var(--accent)" font-family="Bricolage Grotesque, system-ui, sans-serif"></text>
+          <text id="bottle-size" x="60" y="202" text-anchor="middle" font-size="8" fill="var(--ink)" font-family="Instrument Sans, system-ui, sans-serif"></text>
+        </svg>
+      </div>
+      <div class="buy pad">
+        <h1 id="name"></h1>
+        <p id="tagline" class="tagline"></p>
+        <p class="price"><strong id="price"></strong><s id="mrp"></s><span id="save"></span></p>
+        <p id="unit" class="muted"></p>
+        <button id="cta" class="cta" type="button">Add to cart</button>
+      </div>
+    </section>
+    <section class="pad"><h2>Why you will like it</h2><ul id="benefits" class="rows"></ul></section>
+    <section class="pad"><h2>How to serve</h2><ol id="serve" class="steps"></ol></section>
+    <section class="pad"><h2>Ingredients</h2><p id="ingredients"></p><p id="allergens" class="muted"></p></section>
+    <section class="pad"><h2>Questions</h2><div id="faqs"></div></section>
+    <section class="pad"><h2>Reviews</h2><div id="rsum" class="rsum"></div><ul id="reviews" class="rows"></ul></section>
+    <nav id="more" class="pad more"></nav>
+  </article>
+</template>
+<script src="app.js"></script>
+</body>
+</html>

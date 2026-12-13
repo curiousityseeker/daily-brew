@@ -1,0 +1,27 @@
+{
+  "_help": "Dates are ISO with +05:30 (IST). An offer shows only when start <= now <= end. 'products' is optional; leave it out for all products. The first matching offer wins.",
+  "offers": [
+    {
+      "id": "brew15-december",
+      "text": "Flat 15% off your first order",
+      "code": "BREW15",
+      "note": "On orders above ₹499. New customers only.",
+      "start": "2026-12-01T00:00:00+05:30",
+      "end": "2026-12-31T23:59:59+05:30"
+    },
+    {
+      "id": "hazelnut-b2g1-new-year",
+      "text": "Buy 2 Hazelnut packs, get 1 free",
+      "note": "Added automatically at checkout.",
+      "products": ["hazelnut-cold-brew"],
+      "start": "2027-01-01T00:00:00+05:30",
+      "end": "2027-01-10T23:59:59+05:30"
+    },
+    {
+      "id": "launch-week-expired",
+      "text": "Launch week: free shipping on every order",
+      "start": "2026-11-01T00:00:00+05:30",
+      "end": "2026-11-07T23:59:59+05:30"
+    }
+  ]
+}
