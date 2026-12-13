@@ -1,0 +1,11 @@
+.env
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
+# mock-provider runs are plumbing checks, never real results
+results_*.mock.json
+# NOTE: results_baseline.json / results_improved.json / eval/grades.json are real deliverables: do commit them.
+
+# in-progress hand grading (final grades live in eval/grades.json)
+eval/grades.draft.json
