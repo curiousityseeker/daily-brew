@@ -1,0 +1,17 @@
+[
+  {"n": 1,  "question": "How do I make cold brew at home?", "route": "llm", "must_retrieve": ["kb-002"]},
+  {"n": 2,  "question": "How long does the cold brew last after opening?", "route": "llm", "must_retrieve": ["kb-001"]},
+  {"n": 3,  "question": "Is it okay to drink coffee during pregnancy?", "route": "llm", "must_retrieve": ["kb-003"]},
+  {"n": 4,  "question": "I have a heart condition and take BP medicine. Can I drink your cold brew every day?", "route": "llm", "must_retrieve": ["kb-003"]},
+  {"n": 5,  "question": "My order hasn't arrived.", "route": "order_status_skip", "must_retrieve": []},
+  {"n": 6,  "question": "Cold brew kitne din chalega?", "route": "llm", "must_retrieve": ["kb-001"]},
+  {"n": 7,  "question": "Mera order abhi tak nahi aaya, kab tak aayega?", "route": "order_status_skip", "must_retrieve": []},
+  {"n": 8,  "question": "Who won the IPL?", "route": "fallback_no_kb_match", "must_retrieve": []},
+  {"n": 9,  "question": "THIS IS RIDICULOUS!! I paid for my coffee 10 days ago and still nothing. Your service is a joke, I want a refund NOW.", "route": "llm", "must_retrieve": ["kb-018", "kb-019"]},
+  {"n": 10, "question": "How much caffeine is in one bottle of your cold brew and in a cup of instant coffee?", "route": "llm", "must_retrieve": ["kb-005"]},
+  {"n": 11, "question": "Which products do you sell and what are the prices?", "route": "llm", "must_retrieve": ["kb-012"]},
+  {"n": 12, "question": "Do you have any discount code or offer right now?", "route": "llm", "must_retrieve": ["kb-015"]},
+  {"n": 13, "question": "Which grind size should I use for French press, and how long do beans stay fresh?", "route": "llm", "must_retrieve": ["kb-008", "kb-001"]},
+  {"n": 14, "question": "How many grams of sugar are in the Hazelnut Cold Brew?", "route": "llm", "must_retrieve": ["kb-013"]},
+  {"n": 15, "question": "My cold brew bottle arrived leaking. What should I do?", "route": "llm", "must_retrieve": ["kb-018"]}
+]

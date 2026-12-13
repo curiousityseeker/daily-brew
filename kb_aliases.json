@@ -1,0 +1,22 @@
+{
+  "kb-001": ["fridge", "refrigerate", "refrigerator", "expire", "expiry", "expired", "shelf life", "last", "lasts", "fresh", "freshness", "opened", "open", "kitne din chalega", "din", "chalega", "kharab", "fridge mein rakhna", "store", "storage", "beans", "airtight"],
+  "kb-002": ["make", "prepare", "recipe", "ghar pe", "ghar par", "banana", "banaye", "banane", "steep", "ratio", "homemade", "water", "grind", "coarse", "strain"],
+  "kb-003": ["pregnant", "pregnancy", "breastfeeding", "medicine", "medication", "doctor", "heart", "bp", "blood pressure", "diabetes", "medical", "health", "safe", "side effects", "dawai", "dawa", "sehat"],
+  "kb-004": ["order", "delivery", "deliver", "delivered", "shipping", "shipped", "ship", "arrive", "arrived", "track", "tracking", "status", "parcel", "courier", "aayega", "pahunchega", "din", "pincode", "pin code", "dispatch"],
+  "kb-005": ["caffeine", "caffeinated", "mg", "energy", "strong", "strength", "instant", "bottle", "cup", "bottles", "cups"],
+  "kb-006": ["instant", "instant coffee", "hot", "hot coffee", "cup", "teaspoon", "spoon", "prepare", "make", "garam", "iced coffee"],
+  "kb-007": ["ready to drink", "serve", "serving", "drink", "ice", "milk", "shake", "bottle", "peena", "pina", "pine", "chilled"],
+  "kb-008": ["grind", "grinder", "grinding", "coarse", "medium", "fine", "french press", "pour over", "espresso", "moka", "drip", "powder", "ground"],
+  "kb-009": ["unopened", "best before", "expiry", "expire", "expiration", "shelf life", "kharab", "spoil", "spoiled", "sour", "smell", "bad", "bloated", "date", "chalega", "din", "last", "lasts"],
+  "kb-010": ["instant", "jar", "moisture", "damp", "clump", "clumps", "dry spoon", "store", "storage", "keep"],
+  "kb-011": ["decaf", "decaffeinated", "hazelnut", "caffeine", "caffeine free", "sensitive", "sleep", "neend", "night"],
+  "kb-012": ["price", "prices", "cost", "rate", "mrp", "rupees", "rs", "products", "product", "range", "menu", "variants", "flavours", "flavors", "sell", "buy", "pack", "6 pack", "six pack", "beans", "instant", "hazelnut", "classic", "catalog"],
+  "kb-013": ["ingredients", "ingredient", "sugar", "sweet", "sweetened", "unsweetened", "sweetener", "added sugar", "calories", "nutrition", "vegan", "flavour", "flavor", "label", "meetha", "cheeni", "chini", "sugar free", "hazelnut"],
+  "kb-014": ["allergy", "allergic", "allergies", "nut", "nuts", "nut allergy", "allergen", "allergens", "hazelnut", "safe", "doctor", "reaction"],
+  "kb-015": ["offer", "offers", "discount", "coupon", "code", "promo", "promo code", "sale", "deal", "deals", "cashback", "off", "percent", "15%", "brew15", "first order", "new customer", "chhoot", "chhut"],
+  "kb-016": ["free shipping", "shipping charge", "shipping fee", "delivery charge", "delivery charges", "delivery fee", "free delivery", "courier charge", "charges", "minimum order", "499", "49"],
+  "kb-017": ["cancel", "cancellation", "cancelled", "change order", "modify", "edit order", "address change", "order cancel", "cancel karna", "badalna"],
+  "kb-018": ["refund", "return", "returns", "replace", "replacement", "damaged", "damage", "broken", "leak", "leaked", "leaking", "leakage", "wrong item", "wrong", "missing", "toot", "toota", "paisa wapas", "paise wapas", "money back"],
+  "kb-019": ["support", "contact", "help", "helpline", "phone", "call", "email", "whatsapp", "chat", "hours", "timing", "timings", "customer care", "customer service", "complaint", "talk to human", "agent", "representative"],
+  "kb-020": ["dubai", "uae", "abroad", "international", "outside india", "overseas", "nri", "country", "countries", "deliver", "pincode", "pin code", "location", "area", "city", "available"]
+}

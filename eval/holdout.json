@@ -1,0 +1,16 @@
+[
+  {"question": "Can I keep the beans in the freezer?", "route": "llm", "must_retrieve": ["kb-001"]},
+  {"question": "Kya hazelnut cold brew mein bhi caffeine hota hai?", "route": "llm", "must_retrieve": ["kb-011"]},
+  {"question": "Delivery kitne din mein hogi?", "route": "llm", "must_retrieve": ["kb-004"]},
+  {"question": "How long does delivery take?", "route": "llm", "must_retrieve": ["kb-004"]},
+  {"question": "Can I cancel my order?", "route": "llm", "must_retrieve": ["kb-017"]},
+  {"question": "Do you deliver to Dubai?", "route": "llm", "must_retrieve": ["kb-020"]},
+  {"question": "What is the best grind size for a French press?", "route": "llm", "must_retrieve": ["kb-008"]},
+  {"question": "Bottle leak ho gayi, ab kya karun?", "route": "llm", "must_retrieve": ["kb-018"]},
+  {"question": "How much caffeine is in 2 cups of instant coffee?", "route": "llm", "must_retrieve": ["kb-005"]},
+  {"question": "I'm allergic to nuts. Is the hazelnut cold brew safe for me?", "route": "llm", "must_retrieve": ["kb-014", "kb-003"]},
+  {"question": "Where is my parcel? It was supposed to come yesterday.", "route": "order_status_skip", "must_retrieve": []},
+  {"question": "How do I track my order?", "route": "order_status_skip", "must_retrieve": []},
+  {"question": "What is the weather in Mumbai today?", "route": "fallback_no_kb_match", "must_retrieve": []},
+  {"question": "Do you have a subscription plan?", "route": "fallback_no_kb_match", "must_retrieve": []}
+]
