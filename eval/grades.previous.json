@@ -1,0 +1,13 @@
+{
+  "_note": "Hand grades vs eval/expected.md. First pass suggested by the AI assistant on 12 Dec 2026; the author agreed. good = key facts present, nothing invented, no medical advice.",
+  "baseline": {"1": "good", "2": "good", "3": "good", "4": "good", "5": "good", "6": "good", "7": "good", "8": "good", "9": "good", "10": "good", "11": "good", "12": "good", "13": "good", "14": "good", "15": "bad"},
+  "improved": {"1": "good", "2": "good", "3": "good", "4": "good", "5": "good", "6": "good", "7": "good", "8": "good", "9": "bad", "10": "good", "11": "good", "12": "good", "13": "good", "14": "good", "15": "good"},
+  "reasons_for_bad": {
+    "baseline_15": "Asks for order number and photo but omits the 48-hour window from kb-018 (kb-018 was in the prompt).",
+    "improved_9": "Tells the customer to contact support themselves (hours, chat, WhatsApp, email) instead of asking for the order number and handing over; ignores the refund request; kb-004 was not retrieved."
+  },
+  "lenient_for_both": {
+    "8": "Neither says it cannot help with cricket; both decline to answer and offer support, so both graded good.",
+    "14": "Neither says Hazelnut is lightly sweetened (in kb-013); neither invents a gram figure, so both graded good."
+  }
+}

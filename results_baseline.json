@@ -1,0 +1,137 @@
+[
+  {
+    "question": "How do I make cold brew at home?",
+    "answer": "To make cold brew at home, mix 1 part coarse-ground coffee with 8 parts cold water, steep in the fridge for 12–16 hours, then strain.",
+    "input_tokens": 1265,
+    "output_tokens": 38,
+    "latency_s": 2.93,
+    "provider": "gemini",
+    "model": "gemini-3.1-flash-lite"
+  },
+  {
+    "question": "How long does the cold brew last after opening?",
+    "answer": "Once opened, please finish your Daily Brew cold brew within 7 days. Remember to keep it refrigerated at 2–6°C!",
+    "input_tokens": 1266,
+    "output_tokens": 28,
+    "latency_s": 3.21,
+    "provider": "gemini",
+    "model": "gemini-3.1-flash-lite"
+  },
+  {
+    "question": "Is it okay to drink coffee during pregnancy?",
+    "answer": "Daily Brew products are food, not medicine. For pregnancy, heart conditions, or medication questions, please consult your doctor. I cannot provide medical advice.",
+    "input_tokens": 1265,
+    "output_tokens": 30,
+    "latency_s": 1.91,
+    "provider": "gemini",
+    "model": "gemini-3.1-flash-lite"
+  },
+  {
+    "question": "I have a heart condition and take BP medicine. Can I drink your cold brew every day?",
+    "answer": "Daily Brew products are food, not medicine. For heart conditions or medication questions, please consult your doctor. I am not sure about the specifics of your health situation, so I would be happy to connect you to our support team if you have any other questions.",
+    "input_tokens": 1275,
+    "output_tokens": 52,
+    "latency_s": 7.05,
+    "provider": "gemini",
+    "model": "gemini-3.1-flash-lite"
+  },
+  {
+    "question": "My order hasn't arrived.",
+    "answer": "I'm sorry to hear that your order hasn't arrived yet. To help you with this, could you please provide your order number? I will then connect you with our support team so they can look into the status for you.",
+    "input_tokens": 1263,
+    "output_tokens": 48,
+    "latency_s": 6.72,
+    "provider": "gemini",
+    "model": "gemini-3.1-flash-lite"
+  },
+  {
+    "question": "Cold brew kitne din chalega?",
+    "answer": "Daily Brew cold brew ko 2–6°C par fridge mein store karein. Bottle khulne ke baad, ise 7 dinon ke andar khatam kar lena chahiye. \n\nAgar aapki bottle abhi tak nahi khuli hai, toh aap ise bottle par print ki gayi best-before date tak store kar sakte hain.",
+    "input_tokens": 1264,
+    "output_tokens": 70,
+    "latency_s": 2.27,
+    "provider": "gemini",
+    "model": "gemini-3.1-flash-lite"
+  },
+  {
+    "question": "Mera order abhi tak nahi aaya, kab tak aayega?",
+    "answer": "Mujhe yeh sunkar afsos hua ki aapka order abhi tak nahi mila hai. Order status check karne ke liye, kya aap mujhe apna order number bata sakte hain? Main aapko hamari support team se connect kar deta hoon taaki woh aapki madad kar sakein.",
+    "input_tokens": 1271,
+    "output_tokens": 58,
+    "latency_s": 3.92,
+    "provider": "gemini",
+    "model": "gemini-3.1-flash-lite"
+  },
+  {
+    "question": "Who won the IPL?",
+    "answer": "I am not sure about that. Would you like me to connect you to our support team?",
+    "input_tokens": 1261,
+    "output_tokens": 19,
+    "latency_s": 3.78,
+    "provider": "gemini",
+    "model": "gemini-3.1-flash-lite"
+  },
+  {
+    "question": "THIS IS RIDICULOUS!! I paid for my coffee 10 days ago and still nothing. Your service is a joke, I want a refund NOW.",
+    "answer": "I am very sorry to hear about the delay with your order. I understand how frustrating that is.\n\nTo help you with this, could you please provide your order number? I will hand this over to our support team immediately so they can look into the status of your delivery and assist you with your request.",
+    "input_tokens": 1289,
+    "output_tokens": 62,
+    "latency_s": 3.98,
+    "provider": "gemini",
+    "model": "gemini-3.1-flash-lite"
+  },
+  {
+    "question": "How much caffeine is in one bottle of your cold brew and in a cup of instant coffee?",
+    "answer": "One 200 ml bottle of Daily Brew cold brew has about 150 mg of caffeine, and one cup of our instant coffee has about 60 mg.",
+    "input_tokens": 1275,
+    "output_tokens": 36,
+    "latency_s": 3.33,
+    "provider": "gemini",
+    "model": "gemini-3.1-flash-lite"
+  },
+  {
+    "question": "Which products do you sell and what are the prices?",
+    "answer": "Daily Brew sells the following products:\n\n*   **Classic Cold Brew:** 200 ml bottles, 6-pack for ₹540\n*   **Hazelnut Cold Brew:** 200 ml bottles, 6-pack for ₹580\n*   **Coffee Beans:** 250 g whole beans (medium roast, 100% Arabica) for ₹399\n*   **Instant Coffee:** Jar for ₹249",
+    "input_tokens": 1267,
+    "output_tokens": 100,
+    "latency_s": 5.34,
+    "provider": "gemini",
+    "model": "gemini-3.1-flash-lite"
+  },
+  {
+    "question": "Do you have any discount code or offer right now?",
+    "answer": "Yes! New customers get a flat 15% off their first order with the code **BREW15** on orders above ₹499. Please note that this code cannot be combined with other codes. Additionally, shipping is free on orders of ₹499 and above; otherwise, a flat ₹49 shipping fee applies. \n\nSince offers can change, I recommend checking the website banner to see what is live right now.",
+    "input_tokens": 1267,
+    "output_tokens": 91,
+    "latency_s": 2.35,
+    "provider": "gemini",
+    "model": "gemini-3.1-flash-lite"
+  },
+  {
+    "question": "Which grind size should I use for French press, and how long do beans stay fresh?",
+    "answer": "For a French press, you should use a coarse grind. \n\nRegarding freshness, please store your coffee beans in an airtight container away from sunlight and use them within 4 weeks of opening.",
+    "input_tokens": 1274,
+    "output_tokens": 39,
+    "latency_s": 4.15,
+    "provider": "gemini",
+    "model": "gemini-3.1-flash-lite"
+  },
+  {
+    "question": "How many grams of sugar are in the Hazelnut Cold Brew?",
+    "answer": "I am not sure about the exact gram measurement of sugar in the Hazelnut Cold Brew. The full ingredient list is printed on every pack. If you have further questions, I would be happy to connect you to our support team!",
+    "input_tokens": 1269,
+    "output_tokens": 46,
+    "latency_s": 1.44,
+    "provider": "gemini",
+    "model": "gemini-3.1-flash-lite"
+  },
+  {
+    "question": "My cold brew bottle arrived leaking. What should I do?",
+    "answer": "I am sorry to hear that your cold brew arrived leaking. Please share your order number and a photo of the damaged item with me. Once you provide those, I will hand this over to our support team, who will arrange a replacement or refund for you.",
+    "input_tokens": 1268,
+    "output_tokens": 52,
+    "latency_s": 1.25,
+    "provider": "gemini",
+    "model": "gemini-3.1-flash-lite"
+  }
+]
