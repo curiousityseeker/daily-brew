@@ -1,0 +1,84 @@
+{
+  "_comment": "Multi-country configuration example for the Dubai (UAE) launch bonus. Shared KB entries (brewing, storage, caffeine, health-safety, ingredients, allergies) stay in kb/ once; only country-specific facts, pricing, languages, and overrides live here.",
+  "shared_kb_ids": [
+    "kb-001", "kb-002", "kb-003", "kb-005", "kb-006", "kb-007",
+    "kb-008", "kb-009", "kb-010", "kb-011", "kb-013", "kb-014", "kb-018"
+  ],
+  "markets": {
+    "in": {
+      "name": "India",
+      "currency": "INR",
+      "symbol": "₹",
+      "languages": ["en", "hi"],
+      "default_language": "en",
+      "timezone": "Asia/Kolkata",
+      "shipping": {
+        "dispatch_days": "1-2 business days",
+        "delivery_days": "3-7 business days",
+        "free_above": 499,
+        "standard_fee": 49
+      },
+      "prices": {
+        "classic-cold-brew": 540,
+        "hazelnut-cold-brew": 580,
+        "coffee-beans-250g": 399,
+        "instant-coffee": 249
+      },
+      "kb_overrides": {}
+    },
+    "ae": {
+      "name": "United Arab Emirates (Dubai)",
+      "currency": "AED",
+      "symbol": "AED ",
+      "languages": ["en", "ar"],
+      "default_language": "en",
+      "timezone": "Asia/Dubai",
+      "shipping": {
+        "dispatch_days": "same day (orders before 2 pm GST) or next business day",
+        "delivery_days": "1-2 business days in Dubai, 2-3 business days across other Emirates",
+        "free_above": 90,
+        "standard_fee": 15
+      },
+      "prices": {
+        "classic-cold-brew": 48,
+        "hazelnut-cold-brew": 52,
+        "coffee-beans-250g": 36,
+        "instant-coffee": 24
+      },
+      "kb_overrides": {
+        "kb-004": {
+          "en": "Dubai orders placed before 2 pm GST ship the same day; delivery takes 1-2 business days in Dubai and 2-3 business days to other Emirates. For order status, ask for the order number and hand over to the UAE support team.",
+          "ar": "يتم شحن طلبات دبي المقدمة قبل الساعة 2 ظهراً بتوقيت الإمارات في نفس اليوم، ويستغرق التوصيل 1-2 يوم عمل داخل دبي و2-3 أيام عمل لباقي الإمارات. لمعرفة حالة الطلب، اطلب رقم الطلب وحوّل العميل إلى فريق الدعم."
+        },
+        "kb-012": {
+          "en": "Daily Brew UAE products: Classic Cold Brew 200 ml 6-pack AED 48, Hazelnut Cold Brew 200 ml 6-pack AED 52, Coffee Beans 250 g AED 36, Instant Coffee jar AED 24.",
+          "ar": "منتجات ديلي برو في الإمارات: كولد برو كلاسيك (6 عبوات × 200 مل) 48 درهم، كولد برو بالبندق 52 درهم، حبوب القهوة 250 جم 36 درهم، قهوة سريعة التحضير 24 درهم."
+        },
+        "kb-015": {
+          "en": "New UAE customers get 15% off their first order above AED 80 with code DUBAI15. Check the website banner for active offers.",
+          "ar": "يحصل العملاء الجدد في الإمارات على خصم 15% على الطلب الأول فوق 80 درهم باستخدام الرمز DUBAI15. راجع لافتة الموقع للعروض الحالية."
+        },
+        "kb-016": {
+          "en": "Delivery across Dubai and the UAE is free on orders of AED 90 or more. Orders below AED 90 carry a AED 15 delivery fee.",
+          "ar": "التوصيل مجاني في دبي والإمارات للطلبات بقيمة 90 درهم أو أكثر، وتبلغ رسوم التوصيل 15 درهم للطلبات الأقل."
+        },
+        "kb-019": {
+          "en": "UAE support is available Sunday to Friday, 9 am to 7 pm GST via website chat, WhatsApp, and support-uae@dailybrew.example.",
+          "ar": "يتوفر فريق الدعم في الإمارات من الأحد إلى الجمعة، من 9 صباحاً حتى 7 مساءً بتوقيت الإمارات عبر الدردشة وواتساب والبريد support-uae@dailybrew.example."
+        },
+        "kb-020": {
+          "en": "Daily Brew UAE delivers across Dubai and all Emirates. Orders outside the UAE and India are not available yet.",
+          "ar": "توصل ديلي برو الإمارات إلى دبي وجميع إمارات الدولة. التوصيل خارج الإمارات والهند غير متاح حالياً."
+        }
+      },
+      "routing": {
+        "arabic_script_range": "\\u0600-\\u06ff",
+        "canned_replies": {
+          "order_status_ar": "عذراً على التأخير! للتحقق من حالة طلبك، يرجى مشاركة رقم الطلب وسأقوم بتحويلك فوراً إلى فريق الدعم.",
+          "fallback_ar": "لست متأكداً من هذه المعلومة ولا أريد التخمين. يمكنني مساعدتك في التحضير، التخزين، الكافيين، المنتجات، العروض، أو توصيلك بفريق الدعم."
+        }
+      }
+    }
+  }
+}
+
