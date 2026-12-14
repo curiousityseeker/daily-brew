@@ -1,39 +1,185 @@
 {
   "slug": "hazelnut-cold-brew",
+  "breadcrumb": "Cold Brew 6-Packs",
+  "badge": "Batch #09 · Lightly Sweetened",
   "name": "Daily Brew Hazelnut Cold Brew",
+  "shortName": "Hazelnut Cold Brew",
   "label": "Hazelnut",
-  "tagline": "The same 14-hour cold brew, lightly sweetened with natural hazelnut flavour.",
+  "tagline": "Our 14-hour Arabica cold brew layered with toasted hazelnut aroma and a gentle touch of cane sugar.",
   "description": "Daily Brew Hazelnut Cold Brew, 200 ml x 6 pack. Ready to drink, lightly sweetened, about 150 mg caffeine per bottle.",
-  "pack": { "count": 6, "size": "200 ml" },
+  "pack": {
+    "count": 6,
+    "size": "200 ml"
+  },
   "price": 580,
   "mrp": 650,
-  "theme": { "bg": "#E9EBDF", "ink": "#1A130D", "accent": "#7A4A1C", "liquid": "#5B381F" },
+  "theme": {
+    "bg": "#FBF5EC",
+    "surface": "#FFFDF9",
+    "tint": "#F4E8D8",
+    "ink": "#1D130D",
+    "accent": "#9A4D18",
+    "accentText": "#FFFFFF",
+    "swatch": "#9A4D18",
+    "liquid": "#583319",
+    "carton": "#E2CEB6",
+    "garnish": "#7B441C"
+  },
+  "tastingNotes": [
+    "Roasted Hazelnut",
+    "Brown Sugar",
+    "Silky Cocoa"
+  ],
+  "profile": [
+    {
+      "label": "Roast",
+      "value": "Medium",
+      "level": 56
+    },
+    {
+      "label": "Body",
+      "value": "Creamy",
+      "level": 84
+    },
+    {
+      "label": "Acidity",
+      "value": "Very Low",
+      "level": 18
+    },
+    {
+      "label": "Sweetness",
+      "value": "Lightly Sweet",
+      "level": 42
+    }
+  ],
   "benefits": [
-    { "title": "Dessert flavour, coffee body", "text": "Natural hazelnut flavour sits on top of the same smooth cold brew, so it tastes round and nutty, not syrupy." },
-    { "title": "Lightly sweetened", "text": "Enough sweetness to drink it straight from the bottle, far less than a café flavoured latte." },
-    { "title": "Ready when you are", "text": "Shake, pour over ice and drink. About 150 mg of caffeine per 200 ml bottle." }
+    {
+      "title": "Toasted hazelnut, real coffee backbone",
+      "text": "Natural hazelnut flavour sits smoothly on top of 14-hour cold-steeped Arabica—nutty and aromatic without cloying artificial syrup."
+    },
+    {
+      "title": "Lightly sweetened for easy sipping",
+      "text": "Balanced with just enough cane sugar to drink straight over ice, with far less sweetness than a typical café flavoured coffee."
+    },
+    {
+      "title": "The same steady 150 mg boost",
+      "text": "Every 200 ml glass bottle delivers the full ~150 mg caffeine kick of Classic Cold Brew with zero prep time."
+    }
   ],
   "serve": [
-    "Keep the bottles in the fridge at 2-6 °C until you are ready.",
-    "Shake well, then pour over a glass of ice.",
-    "Try 1 part cold brew with 1 part cold milk for a hazelnut latte."
+    {
+      "tag": "2–6 °C",
+      "title": "Keep it chilled",
+      "text": "Store your bottles in the fridge at 2–6 °C so the hazelnut aroma stays bright and crisp."
+    },
+    {
+      "tag": "10 sec",
+      "title": "Shake & pour over ice",
+      "text": "Swirl gently before opening and pour over a tall glass of fresh ice cubes."
+    },
+    {
+      "tag": "1 : 1",
+      "title": "Instant hazelnut latte",
+      "text": "Top with equal parts cold milk or almond milk for a café-grade iced hazelnut latte at home."
+    }
   ],
-  "ingredients": "Filtered water, 100% Arabica coffee, sugar, natural hazelnut flavour.",
-  "allergens": "Flavoured with natural hazelnut flavour. If you have a nut allergy, read the allergen label on the pack and ask your doctor before drinking.",
+  "ingredients": "Filtered water, 100% single-origin Indian Arabica coffee, cane sugar, natural hazelnut flavour.",
+  "allergens": "Flavoured with natural hazelnut flavouring. If you have a nut allergy, read the pack label and consult your doctor before drinking.",
+  "specs": [
+    {
+      "label": "Pack format",
+      "value": "6 × 200 ml glass bottles"
+    },
+    {
+      "label": "Caffeine",
+      "value": "~150 mg per bottle"
+    },
+    {
+      "label": "Steep method",
+      "value": "14-hour cold extraction"
+    },
+    {
+      "label": "Sweetness",
+      "value": "Lightly sweetened"
+    },
+    {
+      "label": "Storage",
+      "value": "2–6 °C refrigerated"
+    },
+    {
+      "label": "Opened shelf life",
+      "value": "Finish within 7 days"
+    }
+  ],
   "faqs": [
-    { "q": "Does it contain real nuts?", "a": "It uses natural hazelnut flavour. If you have a nut allergy, read the allergen label on the pack and check with your doctor first." },
-    { "q": "How sweet is it?", "a": "Lightly sweetened. It is sweeter than Classic and much less sweet than a café flavoured latte." },
-    { "q": "How long does it last?", "a": "Unopened bottles stay good until the best-before date if kept at 2-6 °C. Once opened, finish within 7 days." },
-    { "q": "Is the caffeine the same as Classic?", "a": "Yes, about 150 mg per 200 ml bottle." }
+    {
+      "q": "Does it contain real nuts?",
+      "a": "It is crafted with natural hazelnut flavouring. If you have a nut allergy, please check the allergen declaration on the bottle and consult your doctor first."
+    },
+    {
+      "q": "How sweet is Hazelnut Cold Brew?",
+      "a": "Lightly sweetened—rounder and gentler than Classic, and noticeably less sugary than café syrups or canned iced lattes."
+    },
+    {
+      "q": "How long does it last?",
+      "a": "Unopened bottles stay fresh until the best-before date on the cap at 2–6 °C. Once opened, finish within 7 days."
+    },
+    {
+      "q": "Is the caffeine content the same as Classic?",
+      "a": "Yes. Each 200 ml bottle contains about 150 mg of caffeine."
+    }
   ],
   "reviews": {
     "average": 4.5,
     "count": 612,
+    "recommendPct": 94,
+    "breakdown": [
+      {
+        "stars": 5,
+        "pct": 69
+      },
+      {
+        "stars": 4,
+        "pct": 21
+      },
+      {
+        "stars": 3,
+        "pct": 7
+      },
+      {
+        "stars": 2,
+        "pct": 2
+      },
+      {
+        "stars": 1,
+        "pct": 1
+      }
+    ],
     "items": [
-      { "name": "Neha P.", "city": "Pune", "stars": 5, "text": "The hazelnut is gentle, not artificial. I drink it over ice with no milk at all." },
-      { "name": "Karan M.", "city": "Hyderabad", "stars": 4, "text": "A bit sweeter than I expected, but very easy to drink on a hot afternoon." },
-      { "name": "Farah A.", "city": "Ahmedabad", "stars": 5, "text": "Mixed with milk it tastes like a café hazelnut latte at a third of the price." }
+      {
+        "name": "Neha P.",
+        "city": "Pune",
+        "stars": 5,
+        "flavour": "Hazelnut 6-Pack",
+        "text": "The hazelnut smells warm and roasted, not fake candy syrup. I pour it straight over ice around 4 pm."
+      },
+      {
+        "name": "Karan M.",
+        "city": "Hyderabad",
+        "stars": 4,
+        "flavour": "Hazelnut 6-Pack",
+        "text": "Lightly sweet and super refreshing. Great gateway cold brew if you usually find black coffee too strong."
+      },
+      {
+        "name": "Farah A.",
+        "city": "Ahmedabad",
+        "stars": 5,
+        "flavour": "Hazelnut 6-Pack",
+        "text": "With cold milk and ice it tastes just like a café hazelnut latte at a third of the cost."
+      }
     ]
   },
-  "related": ["classic-cold-brew"]
+  "related": [
+    "classic-cold-brew"
+  ]
 }

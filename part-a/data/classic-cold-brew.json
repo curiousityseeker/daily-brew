@@ -1,39 +1,185 @@
 {
   "slug": "classic-cold-brew",
+  "breadcrumb": "Cold Brew 6-Packs",
+  "badge": "Batch #14 · Unsweetened",
   "name": "Daily Brew Classic Cold Brew",
+  "shortName": "Classic Cold Brew",
   "label": "Classic",
-  "tagline": "Steeped cold for 14 hours. Smooth, low in acidity, no sugar added.",
+  "tagline": "Steeped cold for 14 hours in small batches. Smooth, chocolatey, low in acidity, and zero sugar added.",
   "description": "Daily Brew Classic Cold Brew, 200 ml x 6 pack. Ready to drink, unsweetened, about 150 mg caffeine per bottle.",
-  "pack": { "count": 6, "size": "200 ml" },
+  "pack": {
+    "count": 6,
+    "size": "200 ml"
+  },
   "price": 540,
   "mrp": 600,
-  "theme": { "bg": "#E6EDEC", "ink": "#16110E", "accent": "#1B5A55", "liquid": "#2E1C12" },
+  "theme": {
+    "bg": "#F7F3EB",
+    "surface": "#FFFDF9",
+    "tint": "#EAEFE9",
+    "ink": "#1B130E",
+    "accent": "#185A4B",
+    "accentText": "#FFFFFF",
+    "swatch": "#185A4B",
+    "liquid": "#2F1B12",
+    "carton": "#D8CFC0",
+    "garnish": "#3B2316"
+  },
+  "tastingNotes": [
+    "Dark Chocolate",
+    "Toasted Almond",
+    "Clean Finish"
+  ],
+  "profile": [
+    {
+      "label": "Roast",
+      "value": "Medium",
+      "level": 60
+    },
+    {
+      "label": "Body",
+      "value": "Velvety",
+      "level": 78
+    },
+    {
+      "label": "Acidity",
+      "value": "Low",
+      "level": 22
+    },
+    {
+      "label": "Sweetness",
+      "value": "Unsweetened",
+      "level": 8
+    }
+  ],
   "benefits": [
-    { "title": "Smooth, not bitter", "text": "Cold steeping pulls out the sweet, chocolatey notes and leaves most of the sharp acidity behind." },
-    { "title": "Ready when you are", "text": "Shake, pour over ice and drink. No grinding, no waiting, no equipment." },
-    { "title": "A steady lift", "text": "About 150 mg of caffeine in each 200 ml bottle, a little under two cups of instant coffee." }
+    {
+      "title": "Smooth, never harsh or bitter",
+      "text": "Cold extraction over 14 hours pulls out natural cocoa sweetness while leaving behind up to 65% of the sharp bitterness of hot-brewed coffee."
+    },
+    {
+      "title": "Zero prep, ready in 10 seconds",
+      "text": "Grab a chilled 200 ml glass bottle from the fridge, shake gently, and pour over ice. No grinder, filter paper, or overnight steeping."
+    },
+    {
+      "title": "Clean caffeine with zero added sugar",
+      "text": "Each 200 ml bottle packs about 150 mg of natural Arabica caffeine—roughly two cups of instant coffee—with zero preservatives or syrups."
+    }
   ],
   "serve": [
-    "Keep the bottles in the fridge at 2-6 °C until you are ready.",
-    "Shake well, then pour over a glass of ice.",
-    "Drink it as it is, or mix 1 part cold brew with 1 part cold milk for a creamier cup."
+    {
+      "tag": "2–6 °C",
+      "title": "Chill the bottle",
+      "text": "Keep your 6-pack stored in the fridge between 2–6 °C so every bottle is cold-steeped and crisp."
+    },
+    {
+      "tag": "10 sec",
+      "title": "Shake & pour over ice",
+      "text": "Give the bottle a gentle swirl and pour all 200 ml over a tall glass filled with large ice cubes."
+    },
+    {
+      "tag": "1 : 1",
+      "title": "Black or with cold milk",
+      "text": "Sip straight for bold dark-chocolate notes, or mix 1 part cold brew with 1 part cold milk for an instant iced latte."
+    }
   ],
-  "ingredients": "Filtered water, 100% Arabica coffee.",
-  "allergens": "No added sugar, milk or nuts. Once opened, keep refrigerated and finish within 7 days.",
+  "ingredients": "Filtered water, 100% single-origin Indian Arabica coffee.",
+  "allergens": "No added sugar, dairy, or nuts. Refrigerate at 2–6 °C; once opened, finish within 7 days.",
+  "specs": [
+    {
+      "label": "Pack format",
+      "value": "6 × 200 ml glass bottles"
+    },
+    {
+      "label": "Caffeine",
+      "value": "~150 mg per bottle"
+    },
+    {
+      "label": "Steep method",
+      "value": "14-hour cold extraction"
+    },
+    {
+      "label": "Added sugar",
+      "value": "0 g (Unsweetened)"
+    },
+    {
+      "label": "Storage",
+      "value": "2–6 °C refrigerated"
+    },
+    {
+      "label": "Opened shelf life",
+      "value": "Finish within 7 days"
+    }
+  ],
   "faqs": [
-    { "q": "How long does it last?", "a": "Unopened bottles stay good until the best-before date on the bottle if kept at 2-6 °C. Once opened, finish within 7 days." },
-    { "q": "Is it sweetened?", "a": "No. Classic has no added sugar. Add sugar or milk yourself if you like." },
-    { "q": "How much caffeine is in a bottle?", "a": "About 150 mg per 200 ml bottle. If you are pregnant, on medication or have a heart condition, please ask your doctor before drinking it." },
-    { "q": "How long does delivery take?", "a": "Orders ship in 1-2 business days and arrive in 3-7 business days, depending on your pin code. Shipping is free above ₹499." }
+    {
+      "q": "How long does the cold brew last?",
+      "a": "Unopened bottles stay fresh until the best-before date printed on the cap when kept refrigerated at 2–6 °C. Once opened, finish within 7 days."
+    },
+    {
+      "q": "Is there any sugar or milk added?",
+      "a": "No. Classic Cold Brew is 100% unsweetened and dairy-free—just filtered water and Arabica coffee. You can add milk or sweetener yourself."
+    },
+    {
+      "q": "How much caffeine is in one bottle?",
+      "a": "Each 200 ml bottle has about 150 mg of caffeine. If you are pregnant, have a heart condition, or take medication, please consult your doctor first."
+    },
+    {
+      "q": "How long does delivery take?",
+      "a": "Orders ship within 1–2 business days and arrive in 3–7 business days depending on your pin code. Shipping is free on orders ₹499 and above."
+    }
   ],
   "reviews": {
     "average": 4.6,
     "count": 1284,
+    "recommendPct": 96,
+    "breakdown": [
+      {
+        "stars": 5,
+        "pct": 74
+      },
+      {
+        "stars": 4,
+        "pct": 18
+      },
+      {
+        "stars": 3,
+        "pct": 5
+      },
+      {
+        "stars": 2,
+        "pct": 2
+      },
+      {
+        "stars": 1,
+        "pct": 1
+      }
+    ],
     "items": [
-      { "name": "Asha R.", "city": "Bengaluru", "stars": 5, "text": "Replaced my daily café run. Tastes smooth even without sugar, and the bottles fit in the fridge door." },
-      { "name": "Rohit K.", "city": "Mumbai", "stars": 5, "text": "Arrived cold-packed and well sealed. I add a splash of milk and it tastes like a proper latte." },
-      { "name": "Meera S.", "city": "Delhi", "stars": 4, "text": "Great flavour. I would like a larger pack, but the 6 bottles last me a week." }
+      {
+        "name": "Asha R.",
+        "city": "Bengaluru",
+        "stars": 5,
+        "flavour": "Classic 6-Pack",
+        "text": "Replaced my daily café run completely. Smooth enough to drink black over ice, and the 200 ml bottles stack neatly on the fridge door."
+      },
+      {
+        "name": "Rohit K.",
+        "city": "Mumbai",
+        "stars": 5,
+        "flavour": "Classic 6-Pack",
+        "text": "Arrived cold-packed and tightly sealed. Mixing 1:1 with chilled oat milk tastes better than most ₹250 café iced lattes."
+      },
+      {
+        "name": "Meera S.",
+        "city": "Delhi",
+        "stars": 4,
+        "flavour": "Classic 6-Pack",
+        "text": "Clean cocoa finish with zero sour aftertaste. Only wish there was a 12-pack option in the fridge because 6 bottles go fast."
+      }
     ]
   },
-  "related": ["hazelnut-cold-brew"]
+  "related": [
+    "hazelnut-cold-brew"
+  ]
 }

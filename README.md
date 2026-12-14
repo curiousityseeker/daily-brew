@@ -147,13 +147,13 @@ To launch in Dubai (UAE) with AED pricing, faster local delivery, and English/Ar
 
 ## Part A: Product page template + offer banner
 
-Built in [`part-a/`](part-a/) using plain HTML, CSS, and JavaScript (no build step, no dependencies). See [`part-a/README.md`](part-a/README.md) for full implementation and headless Chrome verification notes.
+Built in [`part-a/`](part-a/) using plain HTML, CSS, and JavaScript (no build step, no dependencies). See [`part-a/README.md`](part-a/README.md) for full implementation and verification notes.
 
-- **Template + two JSON products:** [`index.html`](part-a/index.html) has zero hard-coded product copy; [`app.js`](part-a/app.js) fetches `data/<slug>.json`, populates all fields safely via `textContent` (no `innerHTML`), and computes discount amount, percentage off, and per-bottle cost dynamically.
-  - Default (`?product=classic-cold-brew`): **Daily Brew Classic Cold Brew, 200 ml × 6 pack** (`₹540`, MRP `₹600`, 3 benefits, serve steps, ingredients, 4 FAQs, reviews).
-  - Second product (`?product=hazelnut-cold-brew`): **Daily Brew Hazelnut Cold Brew** (`₹580`, MRP `₹650`), reusing the exact same template with per-product theme colours.
+- **Editorial D2C storefront + two JSON products:** [`index.html`](part-a/index.html) has zero hard-coded product copy; [`app.js`](part-a/app.js) fetches `data/<slug>.json`, populates all fields safely via `textContent` (never `innerHTML`), drives a 3-view gallery (`6-Pack & Pour`, `1:1 Serving Guide`, and `Bottle Label`), flavour swatches, a `1× / 2× / 3× 6-Pack` selector, interactive review star filters, and a slide-over Bag Drawer.
+  - Default (`?product=classic-cold-brew`): **Daily Brew Classic Cold Brew, 200 ml × 6 pack** (`₹540`, MRP `₹600`, 3 benefits, serve steps, ingredients & specs, 4 FAQs, reviews).
+  - Second product (`?product=hazelnut-cold-brew`): **Daily Brew Hazelnut Cold Brew** (`₹580`, MRP `₹650`), reusing the exact same template with per-product theme colours (`Fraunces`, `Plus Jakarta Sans`, and `JetBrains Mono`).
 - **Date-driven offer banner:** Driven by [`part-a/config/offers.json`](part-a/config/offers.json) with explicit `+05:30` (IST) `start`/`end` timestamps and optional `products` scoping (`BREW15` in Dec 2026; `"Buy 2 Hazelnut packs, get 1 free"` in Jan 2027). Automatically hides outside active dates and re-checks every 60 s. Supports `?now=YYYY-MM-DD` for previewing future/past windows.
-- **Mobile-first (375 px):** Tested at 375 px width with zero horizontal overflow, expanding to a 2-column layout at `>= 860 px`, plus a sticky mobile buy bar once the main CTA scrolls out of view.
+- **Mobile-first (`375 px`):** Fits `375 px` width with zero horizontal overflow, expanding to a 2-column sticky-gallery layout at `>= 900 px`, plus a sticky mobile buy bar once the main CTA scrolls out of view.
 - **Bonus — safe live-store release:** Preview on an unpublished branch/theme, test 375 px + desktop + `?now=` boundary timestamps, deploy the template with offers disabled first and turn offers on via `offers.json` only, roll out gradually, and keep one-click rollback (`git revert` or removing the offer entry from `offers.json`).
 
 ---
